@@ -1,0 +1,27 @@
+{
+    "bot_settings": {
+        "maintenance": false,
+        "delays": {
+            "game_min": 30,
+            "game_max": 60,
+            "mouled_min": 5,
+            "mouled_max": 15
+        },
+        "random_day_state": {
+            "last_day_idx": 5,
+            "last_excluded_group": "Group 5",
+            "last_date": "2026-11-29",
+            "last_time": "11:41:38 مساءً"
+        },
+        "auto_play": {
+            "enabled": true,
+            "ask_before_start": true,
+            "start_time": "02:05",
+            "fallback_time": "02:06",
+            "asked_date": "2026-11-30",
+            "prompt_msg_id": null,
+            "skipped_date": "2026-11-30",
+            "auto_started_date": "2026-11-30"
+        }
+    }
+}
